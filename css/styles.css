@@ -433,7 +433,12 @@
     .info-item strong {
       display: block;
       margin-bottom: 6px;
-      color: var(--primary-dark);
+      color: var(--primary);
+    }
+    .info-item span {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--blanco);
     }
 
     .whatsapp-float {
