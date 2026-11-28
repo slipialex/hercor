@@ -6,6 +6,7 @@
       --muted: #5f6470;
       --light: #1c1c1c;
       --white: #1c1c1c;
+      --blanco: #ffffff;
       --shadow: 0 18px 40px rgba(11, 61, 145, 0.15);
     }
 
@@ -15,11 +16,26 @@
       scroll-behavior: smooth;
     }
 
+    @font-face {
+      font-family: HercorFont;
+      src: url(../fonts/RACERZ-VGYG0.OTF) format("truetype");
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: HercorFontText;
+      src: url(../fonts/Arial_Black.ttf) format("truetype");
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
     body {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
+      font-family: Arial, Helvetica, sans-serif, HercorFont, HercorFontText,Arial Black;
       color: var(--text);
-      background: linear-gradient(180deg, #000000 0%, #FFFFFF 140px);
+      background: linear-gradient(180deg, #FDCB46 0%, #000000 140px);
       line-height: 1.6;
     }
 
@@ -153,21 +169,26 @@
       letter-spacing: 0.04em;
       text-transform: uppercase;
     }
-
     h1, h2, h3 {
       margin: 0 0 14px;
       line-height: 1.15;
     }
-
+    
     h1 {
       font-size: clamp(2.7rem, 6vw, 5rem);
-      color: var(--primary-dark);
+      color: var(--primary);
       letter-spacing: -0.04em;
     }
-
+    .heading-font-Hercor {
+      font-family: 'HercorFont', sans-serif;
+    }
+    .text-font-Hercor {
+      font-family: 'HercorFontText', sans-serif;
+    }
+    
     .lead {
       font-size: 1.08rem;
-      color: var(--muted);
+      color: var(--blanco);
       max-width: 620px;
       margin-bottom: 28px;
     }
@@ -182,18 +203,24 @@
     .stats {
       display: flex;
       flex-wrap: wrap;
+      /*justify-content: center;  Centra horizontalmente */
+      /*align-items: center;      Centra verticalmente */
       gap: 26px;
       margin-top: 18px;
     }
 
     .stat {
       min-width: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
     }
 
     .stat strong {
       display: block;
       font-size: 1.7rem;
-      color: var(--primary-dark);
+      color: var(--primary);
     }
 
     .stat span {
@@ -230,7 +257,7 @@
       right: -14px;
       bottom: 28px;
       background: var(--white);
-      color: var(--primary-dark);
+      color: var(--primary);
       padding: 12px 16px;
       border-radius: 16px;
       box-shadow: var(--shadow);
@@ -244,7 +271,7 @@
 
     .section-header h2 {
       font-size: clamp(2rem, 4vw, 3rem);
-      color: var(--primary-dark);
+      color: var(--primary);
       letter-spacing: -0.03em;
     }
 
@@ -290,27 +317,27 @@
     }
 
     .service-card h3 {
-      color: var(--primary-dark);
+      color: var(--primary);
       font-size: 1.4rem;
     }
 
     .service-card p,
     .contact-card p,
     .about-card p {
-      color: var(--muted);
+      color: var(--blanco);
       margin: 0;
     }
 
     .gallery-card img {
       width: 100%;
       height: 260px;
-      object-fit: cover;
+      object-fit: scale-down;
     }
 
     .gallery-card .caption {
       padding: 18px 20px;
       font-weight: 700;
-      color: var(--primary-dark);
+      color: var(--primary);
     }
 
     .about-wrap {
@@ -330,7 +357,7 @@
       margin: 22px 0 0;
       display: grid;
       gap: 12px;
-      color: var(--text);
+      color: var(--primary);
       font-weight: 600;
     }
 
@@ -406,7 +433,12 @@
     .info-item strong {
       display: block;
       margin-bottom: 6px;
-      color: var(--primary-dark);
+      color: var(--primary);
+    }
+    .info-item span {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--blanco);
     }
 
     .whatsapp-float {
